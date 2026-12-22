@@ -124,6 +124,7 @@ Decidueye-Hisui
 Deino
 Delibird
 Delphox
+Dewgong
 Dewott
 Dewpider
 Dhelmise
@@ -153,6 +154,8 @@ Dusclops
 Dusknoir
 Duskull
 Dwebble
+Eelektrik
+Eelektross
 Eevee
 Electabuzz
 Electivire
@@ -492,6 +495,7 @@ Scrafty
 Scraggy
 Scyther
 Seadra
+Seel
 Sentret
 Serperior
 Servine
@@ -583,6 +587,7 @@ Trapinch
 Treecko
 Turtonator
 Turtwig
+Tynamo
 Typhlosion-Hisui
 Tyranitar
 Tyrantrum

@@ -90,6 +90,8 @@ def parse_move(struct_init: NamedInitializer) -> dict:
             case _:
                 pass
 
+    if 'Hidden Power' in move['name']:
+        move['type'] = 'Normal'
     # cleanup: expansion flags sound moves as both sound and ignores substitute
     # showdown dex only expects sound for these instances
     if 'sound' in move['flags'] and 'bypasssub' in move['flags']:

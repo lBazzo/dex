@@ -946,8 +946,8 @@
     "target": "normal",
     "type": "Ice",
     "contestType": "Beautiful",
-    "desc": "Has a 10% chance to lower the target's Attack by 1 stage.",
-    "shortDesc": "10% chance to lower the target's Attack by 1."
+    "desc": "Has a 10% chance to lower the target's Attack by 1 stage. Always hits.",
+    "shortDesc": "10% to lower target's Attack by 1. Always hits."
   },
   "auroraveil": {
     "num": 694,
@@ -2202,8 +2202,8 @@
     "target": "normal",
     "type": "Water",
     "contestType": "Beautiful",
-    "desc": "Has a 10% chance to lower the target's Speed by 1 stage.",
-    "shortDesc": "10% chance to lower the target's Speed by 1."
+    "desc": "Has a 10% chance to lower the target's Speed by 1 stage. Always hits.",
+    "shortDesc": "10% to lower target's Speed by 1. Always hits."
   },
   "bugbite": {
     "num": 450,
@@ -15114,7 +15114,7 @@
   "powertrip": {
     "num": 681,
     "accuracy": 100,
-    "basePower": 20,
+    "basePower": 60,
     "basePowerCallback": true,
     "category": "Physical",
     "name": "Power Trip",
@@ -15211,7 +15211,7 @@
   },
   "present": {
     "num": 217,
-    "accuracy": 90,
+    "accuracy": 100,
     "basePower": 0,
     "category": "Physical",
     "name": "Present",

@@ -201,10 +201,10 @@ def parse_encounters_data(exts, jd: dict, species_names: list[str]) -> dict[str,
                 all_encounters['rates']['rock'] = field['encounter_rates']
             case 'fishing_mons':
                 rates = field['encounter_rates']
-                for slot in field['groups'].get('old_rod', []):
-                    all_encounters['rates']['fish']['old'].append(rates[slot])
-                for slot in field['groups'].get('good_rod', []):
-                    all_encounters['rates']['fish']['good'].append(rates[slot])
+                #for slot in field['groups'].get('old_rod', []):
+                #    all_encounters['rates']['fish']['old'].append(rates[slot])
+                #for slot in field['groups'].get('good_rod', []):
+                #    all_encounters['rates']['fish']['good'].append(rates[slot])
                 for slot in field['groups'].get('super_rod', []):
                     all_encounters['rates']['fish']['super'].append(rates[slot])
 

@@ -3761,7 +3761,7 @@
     "onNegateImmunity": false,
     "num": 543,
     "gen": 5,
-    "desc": "The holder's type immunities granted solely by its typing are negated."
+    "desc": "The holder's type immunities granted solely by its typing are negated. The holder will always be hit by incoming moves if they are effective."
   },
   "rockgem": {
     "name": "Rock Gem",
